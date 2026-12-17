@@ -1,0 +1,439 @@
+[
+ {
+  "name": "Будівельні матеріали",
+  "url": "/budivelni-materialy/",
+  "children": [
+   {
+    "name": "Будівельні суміші",
+    "url": "/budivelni-sumishi/",
+    "icon": "/content/images/6/110x110l80nn0/75591346013177.webp",
+    "children": [
+     {
+      "name": "Клеї",
+      "url": "/klei/"
+     },
+     {
+      "name": "Цемент",
+      "url": "/cement-kupyty/"
+     },
+     {
+      "name": "Штукатурки та шпаклівки",
+      "url": "/shtukaturky-ta-shpaklivky/"
+     },
+     {
+      "name": "Стяжки та підлоги",
+      "url": "/styazhky-ta-pidlohy/"
+     },
+     {
+      "name": "Мурувальні суміші",
+      "url": "/muruvalni-sumishi/"
+     },
+     {
+      "name": "Ґрунтівки",
+      "url": "/gruntivky/"
+     },
+     {
+      "name": "Гідроізоляція",
+      "url": "/hidroizoliatsiia/"
+     }
+    ]
+   },
+   {
+    "name": "Гіпсокартонні системи",
+    "url": "/hipsokartonni-systemy/",
+    "icon": "/content/images/14/110x110l80nn0/91478420998191.webp",
+    "children": [
+     {
+      "name": "Гіпсокартон",
+      "url": "/gipsokarton/"
+     },
+     {
+      "name": "Профіль для гіпсокартону",
+      "url": "/profil-dlia-gipsokartonu/"
+     },
+     {
+      "name": "Кріплення | Підвіси",
+      "url": "/kriplennia-pidvisy/"
+     }
+    ]
+   },
+   {
+    "name": "Утеплювач",
+    "url": "/utepliuvach/",
+    "icon": "/content/images/16/110x110l80nn0/31205002801786.webp",
+    "children": [
+     {
+      "name": "Екструдований пінополістирол (XPS)",
+      "url": "/ekstrudovanyi-pinopolistyrol-xps/"
+     },
+     {
+      "name": "Мінеральна вата",
+      "url": "/mineralna-vata/"
+     },
+     {
+      "name": "Сітка фасадна",
+      "url": "/sitka-fasadna/"
+     },
+     {
+      "name": "Паробар'єр",
+      "url": "/parobarier/"
+     },
+     {
+      "name": "Пінопласт",
+      "url": "/pinoplast/"
+     }
+    ]
+   },
+   {
+    "name": "Фарби та лаки",
+    "url": "/farby-ta-laky/",
+    "icon": "/content/images/31/110x110l80nn0/farba-lateksna-feidal-mattlatex-ua-2-5-l-82734051437784.webp",
+    "children": [
+     {
+      "name": "Водоемульсійні фарби",
+      "url": "/vodoemulsiini-farby/"
+     },
+     {
+      "name": "Ґрунтовки",
+      "url": "/gruntovky/"
+     },
+     {
+      "name": "Лаки",
+      "url": "/laky/"
+     }
+    ]
+   },
+   {
+    "name": "Сайдинг",
+    "url": "/saiding/",
+    "icon": "/content/images/26/110x110l80nn0/73131767006224.webp",
+    "children": [
+     {
+      "name": "Сайдинг Альта-Профіль",
+      "url": "/saiding-alta-profil/"
+     },
+     {
+      "name": "Сайдинг FaSiding",
+      "url": "/fasiding/"
+     }
+    ]
+   },
+   {
+    "name": "OSB-плита",
+    "url": "/osb-plita/",
+    "icon": "/content/images/6/110x110l80nn0/75902092994128.webp",
+    "children": []
+   },
+   {
+    "name": "Газобетон | Цегла",
+    "url": "/gazobeton/",
+    "icon": "/content/images/13/110x110l80nn0/14751475955169.webp",
+    "children": []
+   },
+   {
+    "name": "Садова техніка",
+    "url": "/sadova-tekhnika/",
+    "icon": "/content/images/8/110x110l80nn0/94521338260086.webp",
+    "children": [
+     {
+      "name": "Шланги садові",
+      "url": "/shlanhy-sadovi/"
+     },
+     {
+      "name": "Бетономішалки",
+      "url": "/betonomishalky/"
+     },
+     {
+      "name": "Тачки будівельні та садові",
+      "url": "/tachky-budivelni-sadovi/"
+     },
+     {
+      "name": "Газонокосарки",
+      "url": "/gazonokosarky/"
+     },
+     {
+      "name": "Коси та тримери",
+      "url": "/kosy-ta-trymery/"
+     },
+     {
+      "name": "Мийки високого тиску",
+      "url": "/myiky-vysokoho-tysku/"
+     },
+     {
+      "name": "Бензопили",
+      "url": "/benzopyly/"
+     },
+     {
+      "name": "Садовий інструмент",
+      "url": "/sadovyi-instrument/"
+     }
+    ]
+   },
+   {
+    "name": "Горищні сходи",
+    "url": "/horyshchni-skhody/",
+    "icon": "/content/images/37/110x110l80nn0/40555387095387.webp",
+    "children": []
+   }
+  ]
+ },
+ {
+  "name": "Сантехніка",
+  "url": "/santekhnika/",
+  "children": [
+   {
+    "name": "Душові перегородки",
+    "url": "/dushovi-peregorodky/",
+    "icon": "/content/images/29/88x110l80nn0/dushova-peregorodka-wave-glass-lori-52314434991473.webp",
+    "children": []
+   },
+   {
+    "name": "Душові кабіни та системи",
+    "url": "/dushovi-kabiny-ta-systemy/",
+    "icon": "/content/images/48/110x110l80nn0/78730065547532.webp",
+    "children": []
+   },
+   {
+    "name": "Перегородки для ванни",
+    "url": "/peregorodky-dlia-vanny/",
+    "icon": "/content/images/39/83x110l80nn0/peregorodka-dlia-vanny-wave-glass-margo-41556066660531.webp",
+    "children": []
+   },
+   {
+    "name": "Водонагрівачі | Бойлер",
+    "url": "/vodonahrivachi-boiler/",
+    "icon": "/content/images/30/110x110l80nn0/84240035084501.webp",
+    "children": []
+   },
+   {
+    "name": "Дзеркала з LED підсвічуванням",
+    "url": "/dzerkala-z-led-pidsvichuvanniam/",
+    "icon": "/content/images/40/110x110l80nn0/79915238041010.webp",
+    "children": []
+   },
+   {
+    "name": "Унітази та системи інсталяції",
+    "url": "/unitazy-ta-systemy-instalyatsiyi/",
+    "icon": "/content/images/41/110x110l80nn0/24297461756281.webp",
+    "children": []
+   },
+   {
+    "name": "Меблі та аксесуари для ванної кімнати",
+    "url": "/mebli-ta-aksesuary-dlia-vannoi-kimnaty/",
+    "icon": "/content/images/42/110x110l80nn0/40679634397149.webp",
+    "children": []
+   },
+   {
+    "name": "Рушникосушарки",
+    "url": "/rushnykosusharky/",
+    "icon": "/content/images/7/110x110l80nn0/98169183768958.webp",
+    "children": []
+   },
+   {
+    "name": "Кухонні мийки",
+    "url": "/kukhonni-myiky/",
+    "icon": "/content/images/49/110x110l80nn0/38240027354619.webp",
+    "children": []
+   },
+   {
+    "name": "Змішувачі",
+    "url": "/zmishuvachi/",
+    "icon": "/content/images/13/110x110l80nn0/66702774235410.webp",
+    "children": []
+   },
+   {
+    "name": "Ванни",
+    "url": "/vanny/",
+    "icon": "/content/images/31/110x110l80nn0/16315332690317.webp",
+    "children": []
+   }
+  ]
+ },
+ {
+  "name": "Ламінат | SPC та підлогові покриття",
+  "url": "/pidlohovi-pokryttia/",
+  "children": [
+   {
+    "name": "Ламінат",
+    "url": "/laminat/",
+    "icon": "/content/images/31/110x110l80nn0/laminat-kronotex-superior-advanced-dub-litnii-3901-18411635003944.webp",
+    "children": [
+     {
+      "name": "Акційний ламінат (SALE)",
+      "url": "/aktsiinyi-laminat-sale/"
+     },
+     {
+      "name": "Kronopol",
+      "url": "/kronopol/"
+     },
+     {
+      "name": "Grun Holz",
+      "url": "/grun-holz/"
+     },
+     {
+      "name": "KRONOTEX Superior Advanced",
+      "url": "/kronotex-superior-advanced/"
+     },
+     {
+      "name": "Ялинка Urban Floor",
+      "url": "/laminat-yalynka-urban-floor-herringbone/"
+     },
+     {
+      "name": "Kastamonu (Туреччина)",
+      "url": "/kastamonu-turechchyna/"
+     },
+     {
+      "name": "Ламінат KRONOSPAN",
+      "url": "/laminat-kronospan/"
+     },
+     {
+      "name": "Classen",
+      "url": "/classen/"
+     }
+    ]
+   },
+   {
+    "name": "SPC вінілова підлога",
+    "url": "/spc-vinilova-pidloga/",
+    "icon": "/content/images/44/83x110l80nn0/vinilova-pidloga-apro-wood-wd-204-pl-slate-oak-24811386653941.webp",
+    "children": [
+     {
+      "name": "Вінілова підлога APRO",
+      "url": "/vinilova-pidloga-apro/"
+     },
+     {
+      "name": "Вінілова підлога ADO",
+      "url": "/vinilova-pidloga-ado/"
+     },
+     {
+      "name": "Вінілова підлога LVT UNILIN Textura",
+      "url": "/vinilova-pidloga-lvt-unilin-textura-acoustic-herringbone-yalynka/"
+     }
+    ]
+   },
+   {
+    "name": "Підкладка під ламінат",
+    "url": "/pidkladka-pid-laminat/",
+    "icon": "/content/images/1/110x110l80nn0/30173679602907.webp",
+    "children": []
+   }
+  ]
+ },
+ {
+  "name": "Плитка / Керамограніт",
+  "url": "/plitka-keramogranit/",
+  "children": [
+   {
+    "name": "Плитка 120х60 (Керамограніт)",
+    "url": "/plytka-1200x600/",
+    "icon": "/content/images/35/55x110l80nn0/keramohranit-teo-ceramics-itaka-cream-f-p-full-lappato-600x1200x8-r-55151976538700.webp",
+    "children": []
+   },
+   {
+    "name": "Плитка 60х60 (Керамограніт)",
+    "url": "/plytka-60x60/",
+    "icon": "/content/images/38/110x110l80nn0/keramohranit-space-stone-siryi-matovyi-rektyfikat-600x600-62885085039066.webp",
+    "children": []
+   },
+   {
+    "name": "Плитка 30х60 (Керамограніт)",
+    "url": "/plitka-30x60-keramogranit/",
+    "icon": "/content/images/23/83x110l80nn0/plitka-sentimento-biliy-300x600-glyantseva-81753930237090.webp",
+    "children": []
+   },
+   {
+    "name": "Плитка 47х47 (Керамограніт)",
+    "url": "/plytka-47x47/",
+    "icon": "/content/images/48/110x110l80nn0/plytka-keramohranit-parket-beige-f-p-470x470x7-nr-mat-65567251880579.webp",
+    "children": []
+   },
+   {
+    "name": "Плитка 42х42 (Керамограніт)",
+    "url": "/plytka-42kh42-keramohranit/",
+    "icon": "/content/images/4/110x110l80nn0/plytka-keramohranit-cersanit-calston-grey-420x420x7-69493199015558.webp",
+    "children": []
+   },
+   {
+    "name": "Плитка 30х30 (Керамограніт)",
+    "url": "/keramogranit-29-8x29-8/",
+    "icon": "/content/images/42/110x110l80nn0/keramogranit-cersanit-kamaro-beige-29-8x29-8-91839049085268.webp",
+    "children": []
+   }
+  ]
+ },
+ {
+  "name": "Декоративна штукатурка",
+  "url": "/dekoratyvna-shtukaturka/",
+  "children": [
+   {
+    "name": "Ircom Decor",
+    "url": "/ircom-decor/",
+    "icon": "/content/images/18/110x110l80nn0/65054976227608.webp",
+    "children": []
+   },
+   {
+    "name": "AURA",
+    "url": "/aura/",
+    "icon": "/content/images/28/110x110l80nn0/52697533559540.webp",
+    "children": []
+   },
+   {
+    "name": "Feidal",
+    "url": "/feidal/",
+    "icon": "/content/images/29/110x110l80nn0/52713269031400.webp",
+    "children": []
+   }
+  ]
+ },
+ {
+  "name": "Світильники | Люстри",
+  "url": "/svitylnyky/",
+  "children": [
+   {
+    "name": "LED світильники",
+    "url": "/led-svitylnyky/",
+    "icon": "/content/images/49/110x110l80nn0/led-svitylnyk-smart-kenzo-s-violux-kvadratnyi-100w-30005000k-ip20-bilyi-22581956911606.webp",
+    "children": []
+   },
+   {
+    "name": "Люстри",
+    "url": "/liustry/",
+    "icon": "/content/images/32/110x83l80nn0/krishtaleva-suchasna-lyustra-9001-600cf-sgd-22694438529605.webp",
+    "children": []
+   },
+   {
+    "name": "Точкові світильники",
+    "url": "/tochkovi-svitylnyky/",
+    "icon": "/content/images/9/110x110l80nn0/tochkovyi-svitylnyk-violux-napoli-s-gu10-ip44-47303793458898.webp",
+    "children": []
+   },
+   {
+    "name": "Настінні світильники (бра)",
+    "url": "/nastinni-svitylnyky-bra/",
+    "icon": "/content/images/32/107x110l80nn0/bra-nastinne-valeso-07686-1w-chorne-75637587811401.webp",
+    "children": []
+   },
+   {
+    "name": "Архітектурні та паркові світильники",
+    "url": "/arhitekturni-ta-parkovi-svitylnyky/",
+    "icon": "/content/images/28/110x110l80nn0/svitylnyk-arkhitekturnyi-violux-tetris-2d-chornyi-2x40w-e27-ip54-56694477711630.webp",
+    "children": []
+   }
+  ]
+ },
+ {
+  "name": "Стінові панелі Woodline (Вудлайн)",
+  "url": "/stinovi-paneli-woodline-vudlain/",
+  "children": []
+ },
+ {
+  "name": "Металопрокат, арматура, сітка",
+  "url": "/metaloprokat-armatura-sitka/",
+  "children": []
+ },
+ {
+  "name": "Електрофурнітура",
+  "url": "/elektrofurnitura/",
+  "children": []
+ }
+]
