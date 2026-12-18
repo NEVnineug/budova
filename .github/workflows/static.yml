@@ -32,7 +32,10 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v5
+      - name: Point 404 page at the site base path
+        run: sed -i 's|<base href="/">|<base href="${{ steps.pages.outputs.base_path }}/">|' docs/404.html
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

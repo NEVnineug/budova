@@ -1138,8 +1138,9 @@ function notFound() {
   <form class="search search--page" action="catalog/search/" method="get" role="search"><label class="sr" for="q3">Пошук товарів</label>${icon('search', 'search__ico')}<input id="q3" name="q" type="search" placeholder="Що шукаєте?"><button class="search__btn" type="submit">Знайти</button></form>
   <div class="thanks__a"><a href="catalog/" class="btn btn--y btn--lg">До каталогу</a><a href="./" class="btn btn--line btn--lg">На головну</a></div></div></section>`;
   let html = layout({ route: '404.html', title: 'Сторінку не знайдено | BUDOVA', description: 'Сторінку не знайдено.', body, noindex: true });
-  // 404 віддається з будь-якого шляху — виставляємо <base> на корінь сайту
-  html = html.replace('<meta charset="utf-8">', `<meta charset="utf-8">\n<script>(function(){var p=location.pathname.split('/');var b=/github\\.io$/.test(location.hostname)&&p.length>2?'/'+p[1]+'/':'/';document.write('<base href="'+b+'">');})();</script>`);
+  // Статичний <base>, щоб браузер одразу брав ресурси з кореня сайту.
+  // Якщо сайт живе в підпапці (GitHub Pages: /budova/), workflow підставляє її під час деплою.
+  html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="/">');
   write('404.html', html);
 }
 
